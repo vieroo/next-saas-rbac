@@ -45,7 +45,6 @@ export async function signInWithEmailAndPassword(data: FormData) {
       };
     }
 
-    console.error(error);
     return {
       success: false,
       message: 'Something went wrong. Please, try again later.',
